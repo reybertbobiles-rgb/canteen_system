@@ -1,0 +1,155 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #ff7e5f, #feb47b); /* red-orange gradient */
+    min-height: 100vh;
+    padding: 15px;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #b71c1c; /* dark red */
+    font-size: 1.8em;
+    text-shadow: 1px 1px #fff;
+}
+
+h2 {
+    color: #c62828; /* red heading */
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+/* Forms */
+form {
+    background: #ffffffdd;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+input, select, button {
+    padding: 6px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 13px;
+    border: 1px solid #b71c1c;
+}
+
+input:focus, select:focus {
+    border-color: #d32f2f;
+    outline: none;
+    box-shadow: 0 0 8px #d32f2f44;
+}
+
+button {
+    background: #b71c1c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #d32f2f;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #b71c1c; /* red header */
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background: #fce4ec; /* light pink rows */
+}
+
+/* Links */
+a {
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b71c1c;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    body {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1em;
+    }
+
+    form, table {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    input, select, button {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+        width: 100%;
+    }
+
+    thead tr {
+        display: none; /* hide table headers on mobile */
+    }
+
+    td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    td::before {
+        content: attr(data-label); /* show label before value */
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        padding-left: 10px;
+        font-weight: bold;
+        text-align: left;
+    }
+}
